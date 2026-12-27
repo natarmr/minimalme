@@ -2,10 +2,11 @@
 *.zip
 node_modules/
 .DS_Store
+AGENTS.md
 
 # wrangler files
 .wrangler
 .dev.vars*
-!.dev.vars.example
+! .dev.vars.example
 .env*
-!.env.example
+! .env.example
