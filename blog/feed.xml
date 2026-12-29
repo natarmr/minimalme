@@ -5,20 +5,20 @@
     <link>https://blogs.ramratan.in/</link>
     <description>Notes on machine learning, agentic AI, and building in the open. By Ramratan Padhy.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 12 Nov 2026 09:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:00:00 +0530</lastBuildDate>
     <item>
       <title>Agents on one machine authenticate by co-location. I wanted signatures instead.</title>
       <link>https://blogs.ramratan.in/keryx/</link>
       <guid>https://blogs.ramratan.in/keryx/</guid>
       <pubDate>Thu, 12 Nov 2026 09:00:00 +0530</pubDate>
-      <description>Keryx is a local signed message bus where every message carries an ed25519 signature — the agent never holds its key, so a prompt-injected agent cannot impersonate another.</description>
+      <description>Keryx is a local signed message bus for coordinating AI agents. A wrapper signs messages for an identity and a daemon verifies them against registered keys. Its documented scope is local message attribution; it does not provide an operating-system sandbox or protect against host compromise.</description>
     </item>
     <item>
       <title>OpenNote: Private, Local-First AI Study Tool for Your Documents</title>
       <link>https://blogs.ramratan.in/opennote/</link>
       <guid>https://blogs.ramratan.in/opennote/</guid>
       <pubDate>Fri, 25 Sep 2026 09:00:00 +0530</pubDate>
-      <description>Turn your PDFs and notes into a cited, private study assistant. OpenNote runs locally, cites every answer, and supports free Colab/Kaggle GPU hosting.</description>
+      <description>OpenNote is an open source, terminal-based study tool that turns PDFs, documents, saved web pages, and notes into a searchable local library. It answers questions using retrieved passages and provides source citations. It supports hosted AI providers and locally served models; use a local model for an offline setup.</description>
     </item>
   </channel>
 </rss>

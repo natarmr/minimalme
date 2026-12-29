@@ -1,97 +1,37 @@
-# Ramratan Padhy — AI Specialist & CSE Student
+# Ramratan Padhy — ML Engineer & Agentic AI Developer
 
-## About
-- Name: Ramratan Padhy
-- Role: Machine Learning Engineer & Computer Science Student at SRM University AP
-- Location: Amaravati, Andhra Pradesh, India
-- Focus: Machine Learning, AI
-- Status: Open to Machine Learning Opportunities
+> Ramratan Padhy is a machine learning and agentic AI engineer and a computer science student at SRM University AP, Andhra Pradesh. Based in Bhubaneswar, India; open to research and internships.
 
-## Links
-- [Website](https://ramratan.in/)
-- [Markdown rendering](https://ramratan.in/index.md)
-- [Full text rendering](https://ramratan.in/llms-full.txt)
-- [Blog](https://blogs.ramratan.in/) — [RSS](https://blogs.ramratan.in/feed.xml)
-- [LinkedIn](https://www.linkedin.com/in/ramratan-ntlap/)
-- [GitHub](https://github.com/natarmr)
-- [X (Twitter)](https://x.com/IamRamratan)
-- [Medium](https://medium.com/@ramratanpadhy59)
-- [Email](mailto:ramratanpadhy59@gmail.com)
+This index links to the public portfolio and original articles. The HTML pages are the canonical sources; Markdown and plain text are alternative representations.
 
-## Projects
+## Portfolio
 
-### High-Performance Portfolio
-- Tech: HTML, CSS, Web Optimization
-- Architected a zero-dependency, single-file portfolio site with all CSS inlined, served from a static edge cache.
-- Engineered a completely static, JavaScript-free architecture: no third-party requests and no runtime dependencies, which keeps the attack surface limited to the hosting provider and the origin configuration.
-- A Content-Security-Policy of `default-src 'none'` is served, making script execution structurally unreachable.
+- [Profile, projects, experience, education, and contact](https://ramratan.in/): Work on RAG, LLM research, agentic systems, and mechanistic interpretability.
+- [Questions and answers](https://ramratan.in/#questions): Identity, focus, OpenNote, and hiring contact.
+- [Markdown portfolio](https://ramratan.in/index.md)
+- [Full portfolio text](https://ramratan.in/llms-full.txt)
+- [Resume](https://ramratan.in/ramratan_resume.pdf)
 
-### AI Advertisement Tool (RAG Pipeline)
-- Tech: Python, RAG, ETL
-- Developed an end-to-end content engine using a Retrieval-Augmented Generation (RAG) framework to synthesize data from LinkedIn, GitHub, and web portfolios.
-- Architected an ETL pipeline to clean unstructured web data for LLM-based script generation and automated video/audio synthesis.
+## Projects and original articles
 
-### Temporal RAG Pipeline
-- Tech: Python, RAG, ETL
-- Developed an end-to-end pipeline where you can input a video, and make any query regarding it.
-- Worked with advanced data structures and various audio-video technologies to produce a system capable of answering queries about a video based on timeline and not only semantical similarity.
-
-### Keryx
-- Tech: Rust, ed25519, IPC, agent security
-- Local signed message bus where every message carries an ed25519 signature verified by a daemon (keryxd) against the key registered for the claimed name in config.toml.
-- A wrapper holds the key and signs via a private relay socket so a prompt-injected agent cannot impersonate another identity; relay requests carry no sender or signature fields and the daemon uses verify_strict with no trust-on-first-use.
-- Length-prefixed canonical bytes with domain separation, per-identity monotonic sequence numbers for posts and timestamp+nonce for reads, and provenance enforcement including force_external.
-- Repository: https://github.com/natarmr/keryx — Blog: https://blogs.ramratan.in/keryx/
-
-### GrandTribunal
-- Tech: Python, Gradio, Nemotron, VoxCPM
--Shipped an Ace Attorney-style turn-based AI debate game utilizing voice input for an immersive, hands-free
-player experience. Trained and deployed two specialized Nemotron models on character personality datasets to
-serve as dynamic opponents and logical judges, interfaced through a custom Gradio frontend.
-
-### Independent Research on BitNet-1.58b
-- Tech: Python, Machine Learning, Mathematics
-- Conducting novel research and experimentation on BitNet-1.58b by altering its context length.
-
-### ARGUS
-- Tech: Python, Gemma 4, IoT Simulation
--  Simulated a drone swarm that collectively maps any terrain using Gemma 4 31B vision via Cerebras.
-- Engineered autonomous agent drones sharing a collective memory that aggregates into a unified semantic map
-   displayed on a CesiumJS 3D globe.
-- Used Gemma 4 inference to classify areas on the terrain, map traffic congregation spots
-- Worked with FastAPI to serve as the backend for the simulation
-
-## Experience
-
-### Associate — Next Tech Lab AP (Oct 2025 – Present)
-- Location: Amaravati, Andhra Pradesh
-- Research associate at a QS ReImagine awarded student society.
-- Collaborating with a research collective to explore low-level implementations of emerging technologies.
-- Contributing to peer-to-peer technical workshops on AI architecture.
-
-### Technical Content Writer — Notecove, Stealth Startup (May 2025 – Aug 2025)
-- Location: Remote
-- Authored 30+ comprehensive technical articles and guides on emerging software trends and AI ethics.
-- Synthesized complex engineering concepts into accessible documentation for a specialized audience.
-- Collaborated with the founding team to define the technical voice and content strategy for the platform.
-
-### ML Intern — Hush, Startup (March 2026 – Present)
-- Location: Remote
-- Worked with image models to discern user profiles to keep the app authentic.
-- Collaborated with the founding team to define and enhance user experience.
-
-## Education
-- Bachelor of Technology in Computer Science Engineering, SRM University AP, Andhra Pradesh (2025 – Present)
-- Year 1 SGPA: 9.0/10.0
-
-## Published Work
-- "The Mathematics That Make 1.58-bit Weights Work" — In-depth forensic analysis of BitNet b1.58's quantization survival mechanisms.
+- [OpenNote article](https://blogs.ramratan.in/opennote/): Local-first document study tool with source citations, hosted providers, and local model support. Fully offline use requires a local model.
+- [OpenNote repository](https://github.com/natarmr/opennote)
+- [Keryx article](https://blogs.ramratan.in/keryx/): Local signed message bus for agent identities, with design and threat-model limitations.
+- [Keryx repository](https://github.com/natarmr/keryx)
+- [Grand Tribunal repository](https://github.com/natarmr/TheGrandTribunal): Voice-controlled AI debate game using Nemotron and Gradio.
+- [BitNet research](https://github.com/natarmr/bitnetexpansion): Experiments with BitNet-1.58b context length.
 
 ## Blog
-- Blog: https://blogs.ramratan.in/ (RSS: https://blogs.ramratan.in/feed.xml)
-- "OpenNote: Private, Local-First AI Study Tool for Your Documents" — https://blogs.ramratan.in/opennote/
 
-## Contact
-- LinkedIn: https://www.linkedin.com/in/ramratan-ntlap/
-- Email: ramratanpadhy59@gmail.com
-- Resume: https://ramratan.in/ramratan_resume.pdf
+- [Blog](https://blogs.ramratan.in/)
+- [Archive](https://blogs.ramratan.in/archive/)
+- [Blog index for readers and assistants](https://blogs.ramratan.in/llms.txt)
+- [RSS](https://blogs.ramratan.in/feed.xml)
+
+## Profiles and contact
+
+- [GitHub](https://github.com/natarmr)
+- [LinkedIn](https://www.linkedin.com/in/ramratan-ntlap/)
+- [X](https://x.com/IamRamratan)
+- [Medium](https://medium.com/@ramratanpadhy59)
+- [Email](mailto:ramratanpadhy59@gmail.com)

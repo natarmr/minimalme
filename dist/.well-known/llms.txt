@@ -1,16 +1,37 @@
-# Ramratan Padhy
+# Ramratan Padhy — ML Engineer & Agentic AI Developer
 
-> Ramratan Padhy is a machine learning and agentic AI engineer, and a computer science student at SRM University AP, Andhra Pradesh.
+> Ramratan Padhy is a machine learning and agentic AI engineer and a computer science student at SRM University AP, Andhra Pradesh. Based in Bhubaneswar, India; open to research and internships.
 
-The canonical entry point for this site is [llms.txt](https://ramratan.in/llms.txt).
-A complete plain-text rendering of the site is available at
-[llms-full.txt](https://ramratan.in/llms-full.txt), and a Markdown rendering at
-[index.md](https://ramratan.in/index.md).
+This index links to the public portfolio and original articles. The HTML pages are the canonical sources; Markdown and plain text are alternative representations.
 
-## Links
+## Portfolio
 
-- [Website](https://ramratan.in/)
-- [Blog](https://blogs.ramratan.in/) — [RSS](https://blogs.ramratan.in/feed.xml)
+- [Profile, projects, experience, education, and contact](https://ramratan.in/): Work on RAG, LLM research, agentic systems, and mechanistic interpretability.
+- [Questions and answers](https://ramratan.in/#questions): Identity, focus, OpenNote, and hiring contact.
+- [Markdown portfolio](https://ramratan.in/index.md)
+- [Full portfolio text](https://ramratan.in/llms-full.txt)
+- [Resume](https://ramratan.in/ramratan_resume.pdf)
+
+## Projects and original articles
+
+- [OpenNote article](https://blogs.ramratan.in/opennote/): Local-first document study tool with source citations, hosted providers, and local model support. Fully offline use requires a local model.
+- [OpenNote repository](https://github.com/natarmr/opennote)
+- [Keryx article](https://blogs.ramratan.in/keryx/): Local signed message bus for agent identities, with design and threat-model limitations.
+- [Keryx repository](https://github.com/natarmr/keryx)
+- [Grand Tribunal repository](https://github.com/natarmr/TheGrandTribunal): Voice-controlled AI debate game using Nemotron and Gradio.
+- [BitNet research](https://github.com/natarmr/bitnetexpansion): Experiments with BitNet-1.58b context length.
+
+## Blog
+
+- [Blog](https://blogs.ramratan.in/)
+- [Archive](https://blogs.ramratan.in/archive/)
+- [Blog index for readers and assistants](https://blogs.ramratan.in/llms.txt)
+- [RSS](https://blogs.ramratan.in/feed.xml)
+
+## Profiles and contact
+
 - [GitHub](https://github.com/natarmr)
 - [LinkedIn](https://www.linkedin.com/in/ramratan-ntlap/)
+- [X](https://x.com/IamRamratan)
+- [Medium](https://medium.com/@ramratanpadhy59)
 - [Email](mailto:ramratanpadhy59@gmail.com)

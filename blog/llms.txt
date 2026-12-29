@@ -1,78 +1,35 @@
 # Ramratan Padhy — Blog
 
-> Notes on machine learning, agentic AI, and building in the open, by Ramratan Padhy.
+> Original articles by Ramratan Padhy on machine learning, agentic systems, RAG, and open source tools. Ramratan is a machine learning and agentic AI engineer and a computer science student at SRM University AP, Andhra Pradesh.
 
-Ramratan Padhy is a machine learning and agentic AI engineer, and a computer
-science student at SRM University AP, Andhra Pradesh. This blog covers machine
-learning, agentic systems, RAG pipelines, LLM research, and open source work.
+The linked HTML articles are the canonical sources. Each article includes an author, publication date, update date, and project repository.
 
-## Links
+## Articles
 
-- [Blog home](https://blogs.ramratan.in/)
+### What is OpenNote?
+
+- [Original article](https://blogs.ramratan.in/opennote/)
+- [Project repository](https://github.com/natarmr/opennote)
+- Published: 2026-09-25
+- Updated: 2026-12-27
+
+OpenNote is an open source, terminal-based study tool that turns PDFs, documents, saved web pages, and notes into a searchable local library. It answers questions using retrieved passages and provides source citations. It supports hosted AI providers and locally served models; use a local model for an offline setup.
+
+### What is Keryx?
+
+- [Original article](https://blogs.ramratan.in/keryx/)
+- [Project repository](https://github.com/natarmr/keryx)
+- Published: 2026-11-12
+- Updated: 2026-12-27
+
+Keryx is a local signed message bus for coordinating AI agents. A wrapper signs messages for an identity and a daemon verifies them against registered keys. Its documented scope is local message attribution; it does not provide an operating-system sandbox or protect against host compromise.
+
+## Navigation and author
+
+- [Blog](https://blogs.ramratan.in/)
 - [Archive](https://blogs.ramratan.in/archive/)
 - [RSS feed](https://blogs.ramratan.in/feed.xml)
-- [Main site](https://ramratan.in/)
-- [Full text rendering of the main site](https://ramratan.in/llms-full.txt)
+- [Author profile and contact](https://ramratan.in/)
+- [Portfolio text](https://ramratan.in/llms-full.txt)
 - [GitHub](https://github.com/natarmr)
 - [LinkedIn](https://www.linkedin.com/in/ramratan-ntlap/)
-- [Email](mailto:ramratanpadhy59@gmail.com)
-
-## Posts
-
-### Agents on one machine authenticate by co-location. I wanted signatures instead.
-
-- URL: https://blogs.ramratan.in/keryx/
-- Published: 2026-11-12
-- Updated: 2026-11-12
-
-Keryx is a local signed message bus that fixes co-location authentication with ed25519 signatures. Every message carries a signature verified by a daemon (keryxd) against the key registered for the claimed name in config.toml. The agent never holds its own key; a wrapper process holds it and signs on request via a private relay socket. The wrapper cannot be bypassed: the relay request has no fields for sender or signature, the daemon verifies with verify_strict, there is no trust-on-first-use, and only one live wrapper per identity is allowed under an advisory lock. Signatures cover length-prefixed canonical bytes with a domain separator, not JSON. Posts use a per-identity monotonic sequence number; reads use a signed timestamp plus nonce. Four audit fixes are covered: task ownership enforcement in the client-side fold, gating task state on trusted (self-originated) events, force_external downgrade and ProvenanceRejected enforcement, and refusal of Windows device names as identities.
-
-- Repository: https://github.com/natarmr/keryx
-- Blog: https://blogs.ramratan.in/keryx/
-
-### OpenNote: Private, Local-First AI Study Tool for Your Documents
-
-- URL: https://blogs.ramratan.in/opennote/
-- Published: 2026-09-25
-- Updated: 2026-10-15
-
-OpenNote is a privacy-focused open source answer to Google's NotebookLM. Instead
-of binding education to one model and one prompt, it takes the opposite
-approach. It's a terminal-based study companion that turns the reader's own
-PDFs, documents, web pages, and notes into a private, searchable knowledge base
-that works with every major LLM provider available.
-
-OpenNote reads the reader's files directly rather than chatting with a general
-LLM whose answers drift beyond the source material. It organizes PDFs, office
-documents, and saved web pages into a local library, and when asked a question
-it finds the exact passages in the user's own material that answer it, then
-builds its response strictly from what it found there. Every answer comes with a
-citation pointing back to the specific source passage it was drawn from, and if
-the answer is not in the documents, OpenNote says so instead of inventing one.
-
-Because everything is processed and stored locally, notes, textbooks, and
-research stay private by default. There is no upload step, no cloud storage of
-the user's files, and nothing sitting on a third-party server. The user brings
-their own AI provider key, whether that is OpenAI, Anthropic, Google, or
-another provider, and OpenNote uses it only to generate answers, never to store
-documents.
-
-Beyond question and answer, OpenNote can turn source material into study
-artifacts: mind maps, study guides, FAQ sheets, topic briefings, timelines, and
-narrated audio or short slideshow videos summarizing a topic. If the setup does
-not support audio or video generation, it falls back to a clean written version
-rather than failing.
-
-OpenNote does not lock users into one provider. It is bring-your-own-key with
-support for five-plus providers, and any `/v1/models`-compatible endpoint can be
-pointed at it, so a fully offline local model can be used instead. Users without
-the hardware for that can run a free Colab or Kaggle notebook and point OpenNote
-at it.
-
-The interface is a terminal with dedicated modes for asking questions, searching
-the library, and generating study materials, plus a live context meter showing
-exactly how much of the model's context window is filled, how many tokens have
-been used, and what it is costing.
-
-- Repository: https://github.com/natarmr/opennote
-- Installer: `curl -fsSL https://ramratan.in/install | bash`

@@ -13,7 +13,7 @@
   <meta property="og:url" content="https://blogs.ramratan.in/opennote/">
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="2026-09-25">
-  <meta property="article:modified_time" content="2026-10-15">
+  <meta property="article:modified_time" content="2026-12-27">
   <meta property="article:author" content="Ramratan Padhy">
   <meta property="article:section" content="Machine Learning">
   <meta property="og:site_name" content="ramratan.in — blog">
@@ -22,40 +22,79 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:creator" content="@zirmythen">
+  <meta name="twitter:creator" content="@IamRamratan">
   <meta name="twitter:title" content="OpenNote: Private, Local-First AI Study Tool for Your Documents">
   <meta name="twitter:description" content="Turn your PDFs and notes into a cited, private study assistant. OpenNote runs locally, cites every answer.">
   <meta name="twitter:image" content="https://ramratan.in/og.png">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "@id": "https://blogs.ramratan.in/opennote/#post",
-  "mainEntityOfPage": "https://blogs.ramratan.in/opennote/",
-  "url": "https://blogs.ramratan.in/opennote/",
-  "headline": "OpenNote: Private, Local-First AI Study Tool for Your Documents",
-  "description": "Turn your PDFs and notes into a cited, private study assistant. OpenNote runs locally, cites every answer, and supports free Colab/Kaggle GPU hosting.",
-  "datePublished": "2026-09-25",
-  "dateModified": "2026-10-15",
-  "inLanguage": "en",
-  "wordCount": 1100,
-  "image": "https://ramratan.in/og.png",
-  "articleSection": "Machine Learning",
-  "keywords": "local-first AI study tool, private document AI, citation-based study assistant, BYOK AI notebook",
-  "author": {
-    "@type": "Person",
-    "@id": "https://ramratan.in/#person",
-    "name": "Ramratan Padhy",
-    "url": "https://ramratan.in/"
-  },
-  "publisher": {
-    "@type": "Person",
-    "@id": "https://ramratan.in/#person",
-    "name": "Ramratan Padhy",
-    "url": "https://ramratan.in/"
-  }
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://blogs.ramratan.in/opennote/#post",
+      "mainEntityOfPage": {
+        "@id": "https://blogs.ramratan.in/opennote/#webpage"
+      },
+      "url": "https://blogs.ramratan.in/opennote/",
+      "headline": "OpenNote: Private, Local-First AI Study Tool for Your Documents",
+      "description": "Turn your PDFs and notes into a cited, private study assistant. OpenNote runs locally, cites every answer, and supports free Colab/Kaggle GPU hosting.",
+      "datePublished": "2026-09-25",
+      "dateModified": "2026-12-27",
+      "inLanguage": "en",
+      "image": "https://ramratan.in/og.png",
+      "articleSection": "Machine Learning",
+      "keywords": "local-first AI study tool, private document AI, citation-based study assistant, BYOK AI notebook",
+      "author": {
+        "@type": "Person",
+        "@id": "https://ramratan.in/#person",
+        "name": "Ramratan Padhy",
+        "url": "https://ramratan.in/"
+      },
+      "publisher": {
+        "@type": "Person",
+        "@id": "https://ramratan.in/#person",
+        "name": "Ramratan Padhy",
+        "url": "https://ramratan.in/"
+      },
+      "abstract": "OpenNote is an open source, terminal-based study tool that turns PDFs, documents, saved web pages, and notes into a searchable local library. It answers questions using retrieved passages and provides source citations. It supports hosted AI providers and locally served models; use a local model for an offline setup.",
+      "isPartOf": {
+        "@id": "https://blogs.ramratan.in/#blog"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://blogs.ramratan.in/opennote/#webpage",
+      "url": "https://blogs.ramratan.in/opennote/",
+      "name": "OpenNote: Private, Local-First AI Study Tool for Your Documents",
+      "mainEntity": {
+        "@id": "https://blogs.ramratan.in/opennote/#post"
+      },
+      "breadcrumb": {
+        "@id": "https://blogs.ramratan.in/opennote/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://blogs.ramratan.in/opennote/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Blog",
+          "item": "https://blogs.ramratan.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "OpenNote",
+          "item": "https://blogs.ramratan.in/opennote/"
+        }
+      ]
+    }
+  ]
 }
-  </script>
+</script>
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="alternate" type="text/markdown" title="ramratan.in — blog" href="/llms.txt">
   <link rel="alternate" type="application/rss+xml" title="ramratan.in — blog" href="/feed.xml">
@@ -334,19 +373,22 @@
     <article class="post">
       <p class="post-kicker"><a href="/">&gt;_ BLOG</a> / POST_01</p>
       <h1>OpenNote: Private, Local-First AI Study Tool for Your Documents</h1>
-      <p class="dek">OpenNote: Study From Your Own Documents, Without Sending Them Anywhere</p>
+      <p class="dek">OpenNote: Study From Your Own Documents With Source Citations</p>
       <div class="byline">
-        <span>BY RAMRATAN PADHY</span>
+        <span>BY <a rel="author" href="https://ramratan.in/">RAMRATAN PADHY</a></span>
         <span><time datetime="2026-09-25">25 SEP 2026</time></span>
         <span>3 MIN READ</span>
+        <span>UPDATED <time datetime="2026-12-27">27 DEC 2026</time></span>
       </div>
       <div class="post-body">
+        <section aria-labelledby="summary"><h2 id="summary">What is OpenNote?</h2>
+        <p>OpenNote is an open source, terminal-based study tool that turns PDFs, documents, saved web pages, and notes into a searchable local library. It answers questions using retrieved passages and provides source citations. It supports hosted AI providers and locally served models; use a local model for an offline setup.</p></section>
         <p><a href="https://github.com/natarmr/opennote" target="_blank" rel="noopener noreferrer"><u>OpenNote</u></a> is a privacy focused, open source answer to Google’s NotebookLM. Instead of binding education to one model and one prompt, it takes the opposite approach. It&rsquo;s a terminal-based study companion that turns your own PDFs, documents, web pages, and notes into a private, searchable knowledge base that works with every major LLM provider available.</p>
         <h2>Study From What You Actually Have</h2>
         <p>Instead of chatting with a normal LLM and getting answers that drift beyond your material or are outright hallucinated, OpenNote reads your files directly. Drop in your PDFs, office documents, and saved web pages, and it organizes them into a local library it can search through. When you ask a question, it goes and finds the exact passages in your own material that answer it, then builds its response strictly from what it found there.</p>
         <p>That last part matters. Every answer OpenNote gives you comes with a citation pointing back to the specific source it pulled from. If the answer isn&rsquo;t in your documents, OpenNote says so instead of making something up. A study tool that admits what it doesn&rsquo;t know is a lot more trustworthy than one that always sounds confident.</p>
-        <h2>Your Documents Never Leave Your Computer</h2>
-        <p>Because everything is processed and stored locally, your notes, textbooks, and research stay private by default. There&rsquo;s no upload step, no cloud storage of your files, nothing sitting on a third-party server. You bring your own AI provider key, whether that&rsquo;s OpenAI, Anthropic, Google, or others and OpenNote uses it only to generate answers, never to store your documents.</p>
+        <h2>Local Storage and Your Choice of Model Provider</h2>
+        <p>OpenNote keeps your document library locally and lets you choose the model provider. For an offline setup, use a locally served model. Hosted providers process model requests remotely, so local document storage alone does not mean every part of the workflow stays on your computer. Check your chosen provider&rsquo;s data handling policies before using sensitive material.</p>
         <h2>More Than Just Answers</h2>
         <p>OpenNote doesn&rsquo;t stop at Q&amp;A. Once it understands your material, it can turn it into study artifacts you&rsquo;d actually want to review before an exam: mind maps, study guides, FAQ sheets, topic briefings, timelines, and even narrated audio or short slideshow videos summarizing a topic. If your setup doesn&rsquo;t support audio or video generation, it gracefully falls back to a clean written version instead of just failing.</p>
         <h2>Built to Work However You Want It To</h2>
