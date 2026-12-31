@@ -7,7 +7,6 @@ This index links to the public portfolio and original articles. The HTML pages a
 ## Portfolio
 
 - [Profile, projects, experience, education, and contact](https://ramratan.in/): Work on RAG, LLM research, agentic systems, and mechanistic interpretability.
-- [Questions and answers](https://ramratan.in/#questions): Identity, focus, OpenNote, and hiring contact.
 - [Markdown portfolio](https://ramratan.in/index.md)
 - [Full portfolio text](https://ramratan.in/llms-full.txt)
 - [Resume](https://ramratan.in/ramratan_resume.pdf)
@@ -35,3 +34,21 @@ This index links to the public portfolio and original articles. The HTML pages a
 - [X](https://x.com/IamRamratan)
 - [Medium](https://medium.com/@ramratanpadhy59)
 - [Email](mailto:ramratanpadhy59@gmail.com)
+
+## Questions and answers
+
+### Who is Ramratan Padhy?
+
+Ramratan Padhy is a machine learning and agentic AI engineer and a computer science student at SRM University AP, Andhra Pradesh. He is based in Bhubaneswar, India.
+
+### What does Ramratan work on?
+
+Ramratan works on retrieval-augmented generation (RAG), large language models, agentic systems, and mechanistic interpretability. His open source projects include OpenNote, Keryx, and Grand Tribunal.
+
+### What is OpenNote?
+
+OpenNote is an open source, terminal-based study tool that builds a searchable library from PDFs, documents, web pages, and notes, and generates answers with source citations. It supports hosted AI providers and locally served models; use a local model for an offline setup.
+
+### How can I contact Ramratan about machine learning roles?
+
+Ramratan is open for machine learning roles. Contact him at ramratanpadhy59@gmail.com or through LinkedIn to discuss a role or collaboration.

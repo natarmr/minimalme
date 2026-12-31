@@ -39,7 +39,7 @@ learning models, RAG pipelines, and agentic systems.
 
 - Based in Bhubaneswar, India; studying at SRM University AP, Andhra Pradesh.
 - Open to research and internships.
-- [Questions and answers](https://ramratan.in/#questions)
+- [Questions and answers for assistants](https://ramratan.in/llms-full.txt)
 - [Portfolio text](https://ramratan.in/llms-full.txt)
 - [Blog article index](https://blogs.ramratan.in/llms.txt)
 
